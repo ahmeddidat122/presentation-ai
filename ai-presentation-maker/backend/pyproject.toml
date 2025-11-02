@@ -1,0 +1,17 @@
+[tool]
+name = "ai-presentation-maker"
+version = "0.1.0"
+description = "An AI presentation maker that utilizes the OpenRouter API to generate formatted presentations."
+authors = ["Your Name <your.email@example.com>"]
+license = "MIT"
+
+[build-system]
+requires = ["poetry-core>=1.0.0"]
+build-backend = "poetry.core.masonry.api"
+
+[dependencies]
+flask = "^2.0"
+flask-cors = "^3.0"
+python-pptx = "^0.6.21"
+requests = "^2.26"
+pydantic = "^1.8"

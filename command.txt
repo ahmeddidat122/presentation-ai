@@ -1,0 +1,9 @@
+cd ai-presentation-maker/backend
+uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload
+
+
+cd ai-presentation-maker/backend
+uvicorn app.main:app --host 0.0.0.0 --port 8000 --reload
+
+cd ai-presentation-maker/frontend
+npm start

@@ -1,0 +1,83 @@
+{
+  "name": "Documents Library",
+  "type": "folder",
+  "path": "",
+  "children": [
+    {
+      "name": "Business",
+      "type": "folder",
+      "path": "Business",
+      "children": [
+        {
+          "name": "Reports",
+          "type": "folder",
+          "path": "Business/Reports",
+          "children": []
+        },
+        {
+          "name": "Presentations",
+          "type": "folder",
+          "path": "Business/Presentations",
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Science",
+      "type": "folder",
+      "path": "Science",
+      "children": [
+        {
+          "name": "Research",
+          "type": "folder",
+          "path": "Science/Research",
+          "children": []
+        },
+        {
+          "name": "Publications",
+          "type": "folder",
+          "path": "Science/Publications",
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Education",
+      "type": "folder",
+      "path": "Education",
+      "children": [
+        {
+          "name": "Courses",
+          "type": "folder",
+          "path": "Education/Courses",
+          "children": []
+        },
+        {
+          "name": "Materials",
+          "type": "folder",
+          "path": "Education/Materials",
+          "children": []
+        }
+      ]
+    },
+    {
+      "name": "Technology",
+      "type": "folder",
+      "path": "Technology",
+      "children": [
+        {
+          "name": "Documentation",
+          "type": "folder",
+          "path": "Technology/Documentation",
+          "children": []
+        },
+        {
+          "name": "Guides",
+          "type": "folder",
+          "path": "Technology/Guides",
+          "children": []
+        }
+      ]
+    }
+  ]
+}
